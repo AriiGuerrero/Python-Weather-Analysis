@@ -52,7 +52,7 @@ The original weather dataset is **not included** in this repository because its 
 ## 👩‍💻 Authors
 
 **Ariana Guerrero**
-**Luis Garcia**
+**y Luis Garcia**
 
 ---
 
